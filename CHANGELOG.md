@@ -1,3 +1,99 @@
+## [0.8.16]
+
+### Added
+ - `app-window-mac-minus`
+ - `app-window-mac-plus`
+ - `app-window-minus`
+ - `app-window-plus`
+ - `balcony`
+ - `baseball`
+ - `basketball`
+ - `beach-ball`
+ - `bowl-chopsticks`
+ - `bowling`
+ - `boxing-glove`
+ - `braces-sigma`
+ - `chevrons-down-up-offset`
+ - `chevrons-right-left-offset`
+ - `columns-2-plus-left`
+ - `columns-2-plus-right`
+ - `elevator`
+ - `file-text-sparkles`
+ - `football-helmet`
+ - `football`
+ - `globe-clock`
+ - `golf-ball`
+ - `ice-skate`
+ - `image-sparkles`
+ - `list-x-corner`
+ - `mail-send`
+ - `plane-off`
+ - `rectangle-horizontal-play`
+ - `rectangle-horizontal-plus`
+ - `rows-2-plus-bottom`
+ - `rows-2-plus-top`
+ - `screwdriver`
+ - `shuttlecock`
+ - `square-plus-corner`
+ - `square-text-align-bottom-center`
+ - `square-text-align-bottom-left`
+ - `square-text-align-bottom-right`
+ - `square-text-align-middle-center`
+ - `square-text-align-middle-left`
+ - `square-text-align-middle-right`
+ - `square-text-align-top-center`
+ - `square-text-align-top-left`
+ - `square-text-align-top-right`
+ - `stairs-arrow-down-left`
+ - `stairs-arrow-up-right`
+ - `steering-wheel`
+ - `table-tennis`
+ - `tennis-ball`
+ - `train-high-speed`
+ - `trash-leaf`
+
+### Updated
+ - `archive-arrow-down`
+ - `archive-arrow-up`
+ - `calendar-arrow-down`
+ - `calendar-arrow-up`
+ - `clipboard-copy`
+ - `clipboard-paste`
+ - `clock-arrow-down`
+ - `clock-arrow-left`
+ - `clock-arrow-right`
+ - `clock-arrow-up`
+ - `cloud-download`
+ - `cloud-upload`
+ - `file-input`
+ - `file-output`
+ - `folder-input`
+ - `folder-output`
+ - `hard-drive-download`
+ - `hard-drive-upload`
+ - `list-clock`
+ - `message-circle-reply`
+ - `message-square-reply`
+ - `monitor-smartphone`
+ - `party-popper`
+ - `rectangle-horizontal`
+ - `rectangle-vertical`
+ - `rugby-ball`
+ - `smartphone-charging`
+ - `smartphone-nfc`
+ - `smartphone-user-round`
+ - `smartphone`
+ - `square-sigma`
+ - `sunrise`
+ - `sunset`
+ - `tablet-smartphone`
+ - `vibrate-off`
+ - `vibrate`
+ - `waves-arrow-down`
+ - `waves-arrow-up`
+ - `wind-arrow-down`
+ - `wind-arrow-up`
+
 ## [0.8.15]
 
 ### Added
