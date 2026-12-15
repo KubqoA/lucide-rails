@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    lucide-rails (0.8.17)
+    lucide-rails (0.8.18)
       railties (>= 7.2)
 
 GEM

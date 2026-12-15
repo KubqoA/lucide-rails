@@ -1,3 +1,21 @@
+## [0.8.18]
+
+### Added
+ - `big-wave`
+ - `folder-box`
+ - `house-crack-ground`
+ - `table-dictionary`
+ - `trowel`
+ - `user-question-mark`
+ - `user-round-question-mark`
+ - `volcano`
+
+### Updated
+ - `camcorder-off`
+ - `camcorder`
+ - `mountain-snow`
+ - `mountain`
+
 ## [0.8.17]
 
 ### Added
