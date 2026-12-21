@@ -1,3 +1,17 @@
+## [0.8.19]
+
+### Added
+ - `circle-dollar-sign-off`
+ - `circle-small-off`
+ - `circles-small`
+ - `clock-x`
+ - `duck`
+ - `egg-crack`
+ - `hammer-ball-peen`
+ - `leather`
+ - `shield-arrow-right-enter`
+ - `wardrobe`
+
 ## [0.8.18]
 
 ### Added
