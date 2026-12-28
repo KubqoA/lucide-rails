@@ -1,3 +1,28 @@
+## [0.8.20]
+
+### Added
+ - `badge-off`
+ - `calendar-day-first`
+ - `calendar-day-last`
+ - `calendar-dot`
+ - `car-plug`
+ - `car-zap`
+ - `laptop-minimal-off`
+ - `laptop-minimal-x`
+ - `leather-off`
+ - `parallelogram`
+ - `search-plus`
+ - `tag-cog`
+ - `user-clock`
+
+### Updated
+ - `bitcoin`
+ - `git-branch-plus`
+ - `joystick`
+ - `lasso-select`
+ - `mail-search`
+ - `regex`
+
 ## [0.8.19]
 
 ### Added
